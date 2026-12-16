@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iVeg</title>
+<meta name="claude:search" content="iVeg é um app de delivery de comida só com pratos veganos e vegetarianos, em verde-limão. A pessoa escolhe lojas por categoria, monta a sacola, aplica cupom, escolhe o pagamento e acompanha o pedido até a entrega. Um filtro barra qualquer prato com carne, e há uma área para restaurantes parceiros cadastrarem pratos. Parecido com apps de delivery de restaurantes.">
+<meta name="theme-color" content="#84cc16">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="app">
+  <main id="view" aria-live="polite"><p class="boot">Carregando o iVeg…</p></main>
+  <button id="bagbar" type="button" data-go="sacola" hidden></button>
+  <nav id="tabs" aria-label="Navegação principal">
+    <a href="#inicio" data-tab="inicio"><svg class="i" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>Início</a>
+    <a href="#busca" data-tab="busca"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Busca</a>
+    <a href="#pedidos" data-tab="pedidos"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>Pedidos</a>
+    <a href="#perfil" data-tab="perfil"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>Perfil</a>
+  </nav>
+  <div id="sheet" hidden></div>
+  <div id="toast" role="status"></div>
+</div>
+<script src="js/veg-filter.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

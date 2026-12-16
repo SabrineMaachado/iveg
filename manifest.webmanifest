@@ -1,0 +1,10 @@
+{
+  "name": "iVeg — delivery vegano e vegetariano",
+  "short_name": "iVeg",
+  "lang": "pt-BR",
+  "start_url": "./#inicio",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#84cc16",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
